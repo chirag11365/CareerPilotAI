@@ -1,149 +1,57 @@
+ <div align="center">
 
+# 🚀 CareerPilot AI
 
-\<h1 align="center">🚀 CareerPilot AI\</h1>
+### Your Career. Your Potential. Your AI Copilot.
 
-\<h3 align="center">Your Career. Your Potential. Your AI Copilot.\</h3>
+An AI-powered career and internship management platform designed to help students discover opportunities, manage their profiles, and navigate their career journey.
 
-\<p align="center">   An AI-powered career and internship management platform designed to help students discover opportunities, manage their profiles, and navigate their career journey. \</p>
+<br/>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />   \<img src="[https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=node.js\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express-000000?style=for-the-badge\&logo=express\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" /> \</p>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
 
-\<p align="center">   \<a href="[https://github.com/chirag11365/CareerPilotAI](https://github.com/chirag11365/CareerPilotAI)">GitHub Repository\</a> \</p>
+<br/><br/>
+
+[GitHub Repository](https://github.com/chirag11365/CareerPilotAI)
+
+</div>
 
 ---
 
 ## ✨ About the Project
 
-Finding the right internship or career opportunity can be overwhelming. Students often struggle to identify relevant opportunities, organize their professional information, and understand which career paths align with their skills.
-
-**CareerPilot AI** aims to simplify this process through an integrated platform that brings career management, internship discovery, and AI-powered assistance together.
-
-The goal is simple: make career planning smarter, more organized, and accessible.
-
-## 🌟 Key Features
-
-- 🤖 **AI-Powered Career Assistance** – Intelligent assistance for career-related tasks.
-- 💼 **Internship Discovery** – Explore and manage internship opportunities.
-- 🎯 **Career Personalization** – Organize skills, preferences, and professional information.
-- 👤 **User Profiles** – Maintain personal career profiles, education, skills, and projects.
-- 📊 **Career Management** – Keep important career information organized in one place.
-- 🔐 **Authentication** – User account and authentication functionality.
-
-## 📸 Application Preview
-
-> Add screenshots of your actual working application in the assets folder.
-
-### Login Page
-
-
-
-### Dashboard
-
-
-
-### Internship Discovery
-
-
-
-### User Profile
-
-
-
----
+Finding the right internship or career opportunity can be overwhelming. CareerPilot AI aims to simplify this journey by bringing career management, internship discovery, and AI-powered assistance into one platform.
 
 ## 🛠️ Tech Stack
 
-| Technology                     | Purpose                                       |
-| ------------------------------ | --------------------------------------------- |
-| React.js                       | Frontend development                          |
-| Vite                           | Frontend development server and build tooling |
-| JavaScript                     | Application logic                             |
-| Node.js                        | Backend runtime                               |
-| Express.js                     | Backend API                                   |
-| MongoDB Atlas                  | Cloud database                                |
-| Mongoose / Database Repository | Data management                               |
+- **Frontend:** React, Vite, JavaScript
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB Atlas
+- **Development:** REST APIs, Git, GitHub
 
-## 🏗️ Project Architecture
+## 🚀 Getting Started
 
-```text
-CareerPilotAI/
-│
-├── client/                 # React frontend
-│   ├── src/
-│   ├── public/
-│   └── package.json
-│
-├── server/                 # Node.js backend
-│   ├── src/
-│   │   ├── agents/
-│   │   ├── config/
-│   │   ├── controllers/
-│   │   ├── data/
-│   │   ├── jobs/
-│   │   ├── middleware/
-│   │   ├── models/
-│   │   ├── routes/
-│   │   ├── services/
-│   │   └── utils/
-│   └── package.json
-│
-├── assets/                 # README images
-│   ├── careerpilot-banner.png
-│   ├── login.png
-│   ├── dashboard.png
-│   ├── internships.png
-│   └── profile.png
-│
-└── README.md
-```
-
-## ⚙️ Getting Started
-
-Follow these steps to run CareerPilot AI locally.
-
-### Prerequisites
-
-Make sure you have installed:
-
-- [Node.js](https://nodejs.org/)
-- [MongoDB Atlas](https://www.mongodb.com/cloud/atlas)
-- [Git](https://git-scm.com/)
-- A code editor such as VS Code.
-
-### 1. Clone the Repository
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/chirag11365/CareerPilotAI.git
-```
-
-### 2. Navigate to the Project
-
-```bash
 cd CareerPilotAI
 ```
 
-### 3. Setup the Backend
+### 2. Setup the backend
 
 ```bash
 cd server
 npm install
-```
-
-Configure your backend environment variables in the `server/.env` file according to the variables defined in `server/src/config/env.js`.
-
-Start the backend:
-
-```bash
 npm run dev
 ```
 
-Backend API:
-
-```text
-http://localhost:5000
-```
-
-### 4. Setup the Frontend
+### 3. Setup the frontend
 
 Open another terminal:
 
@@ -153,48 +61,58 @@ npm install
 npm run dev
 ```
 
-Frontend application:
+### 4. Environment Variables
+
+Create a `.env` file inside the server directory and configure your required environment variables.
+
+**Important:** Never upload your actual `.env` file, database credentials, API keys, or secrets to GitHub.
+
+## 📸 Application Screenshots
+
+<!-- Add your actual application screenshots here -->
+
+## 📂 Project Structure
 
 ```text
-http://localhost:5173
+CareerPilotAI/
+│
+├── client/          # React frontend
+│
+├── server/          # Node.js backend
+│   ├── src/
+│   │   ├── agents/
+│   │   ├── config/
+│   │   ├── controllers/
+│   │   ├── models/
+│   │   ├── routes/
+│   │   ├── services/
+│   │   └── utils/
+│   │
+│   └── package.json
+│
+├── README.md
+└── spec.md
 ```
 
-### 5. Access the Application
+## 🎯 Project Goals
 
-Open your browser and visit:
-
-[**http://localhost:5173**](http://localhost:5173)
-
-Make sure MongoDB Atlas is accessible and your backend environment is configured correctly.
-
----
-
-## 🔒 Environment Variables & Security
-
-- Never commit `.env` files or database credentials.
-- Keep API keys and secrets private.
-- Configure your MongoDB connection securely.
-- Use environment variables for sensitive configuration.
-
-## 🚀 Future Enhancements
-
-- More advanced AI-powered career recommendations.
-- Improved internship matching based on candidate profiles.
-- Resume analysis and optimization.
-- Personalized career roadmaps.
-- Enhanced analytics and career insights.
+- Simplify internship discovery.
+- Help students organize their career profiles.
+- Provide an integrated platform for career management.
+- Explore AI-powered career assistance.
 
 ## 👨‍💻 Author
 
 **Chirag Verma**
 
-B.Tech | Electronics and Communication Engineering
-
-- GitHub: [@chirag11365](https://github.com/chirag11365)
-- Project: [CareerPilot AI](https://github.com/chirag11365/CareerPilotAI)
+[GitHub](https://github.com/chirag11365) 
 
 ---
 
-\<p align="center">
-&#x20; \<b>Built with ❤️ and a vision to make career discovery smarter.\</b>
-\</p>
+<div align="center">
+
+### ⭐ If you find this project interesting, consider giving it a star!
+
+Built with ❤️ by Chirag Verma
+
+</div>
