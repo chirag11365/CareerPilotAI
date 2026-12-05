@@ -70,6 +70,8 @@ Create a `.env` file inside the server directory and configure your required env
 ## 📸 Application Screenshots
 
 <!-- Add your actual application screenshots here -->
+<img width="428" height="402" alt="image" src="https://github.com/user-attachments/assets/ac99b4df-308e-4e79-a833-f5cbc58388e1" />
+
 
 ## 📂 Project Structure
 
