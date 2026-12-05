@@ -1,23 +1,126 @@
-# CareerPilot AI
+# 🚀 CareerPilot AI
 
-CareerPilot AI is a resume-driven internship CRM. The project is split into a React client in `client/` and an Express API in `server/`.
+### Your Career. Your Potential. Your AI Copilot.
 
-## Run locally
+**CareerPilot AI** is an AI-powered career and internship management platform designed to help students organize their career journey and discover opportunities aligned with their skills and experience.
 
-1. Install dependencies in each application folder: `cd server && npm install`, then `cd ../client && npm install`.
-2. Start the API with `cd server && npm run dev` (port 5000).
-3. Start the UI with `cd client && npm run dev` (port 5173).
-4. With no `MONGODB_URI`, the API uses seeded in-memory data. Demo login: `demo@careerpilot.ai` / `Password@123`.
+---
 
-Copy `server/.env.example` to `server/.env` to configure MongoDB, CORS, JWT, or Ollama settings. MongoDB demo seeding is available with `cd server && node scripts/seedDemoData.js`; it uses `demo@careerpilot.ai` / `Demo@12345`.
+## ✨ About the Project
 
-## Implemented phases
+Finding the right internship or career opportunity can be overwhelming. CareerPilot AI aims to simplify this journey by bringing career discovery and personal career management into one platform.
 
-- Phase 1: storage abstraction, MongoDB schemas, JWT authentication, profile preferences, guarded PDF resume uploads, resume history, and pipeline reset.
-- Phase 2: ranked catalog and best-effort Remotive discovery, matching, and skill-gap reports.
-- Phase 3: honest skills-only resume tailoring and a dependency-free PDF writer.
-- Phase 4: application progression, tracker CRUD, and milestone notifications.
-- Phase 5: analytics, dashboard, workflow graph, and scheduled discovery/matching/reminder jobs.
-- Phase 6: memory and Mongo demo seeds plus API and UI coverage for the requested workflow.
+Built with a modern full-stack architecture, the platform combines a responsive frontend, backend services, and MongoDB database integration.
 
-The app is designed to work without MongoDB, a Redis queue, or a reachable LLM service. External internship discovery is optional and falls back to the local catalog.
+## 🛠️ Tech Stack
+
+| Category | Technologies |
+|---|---|
+| Frontend | React.js, Vite |
+| Backend | Node.js |
+| Database | MongoDB Atlas |
+| Authentication | [Add actual authentication method] |
+| Development Tools | VS Code, Git, GitHub |
+
+## 📸 Application Preview
+
+_Add screenshots of your application here._
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+## 📂 Project Structure
+
+```text
+CareerPilotAI/
+│
+├── client/                 # Frontend application
+│   ├── src/
+│   └── package.json
+│
+├── server/                 # Backend application
+│   ├── src/
+│   │   ├── agents/
+│   │   ├── config/
+│   │   ├── controllers/
+│   │   ├── models/
+│   │   ├── routes/
+│   │   ├── services/
+│   │   └── utils/
+│   └── package.json
+│
+├── .gitignore
+└── README.md
+```
+
+## ⚙️ Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/chirag11365/CareerPilotAI.git
+```
+
+### 2. Navigate to the Project
+
+```bash
+cd CareerPilotAI
+```
+
+### 3. Setup Backend
+
+```bash
+cd server
+npm install
+npm run dev
+```
+
+### 4. Setup Frontend
+
+Open another terminal:
+
+```bash
+cd client
+npm install
+npm run dev
+```
+
+### 5. Environment Variables
+
+Create the required `.env` file inside the server directory.
+
+Configure the variables required by your application, such as:
+
+```env
+PORT=5000
+MONGODB_URI=your_mongodb_connection_string
+```
+
+_Add other required variables from your actual environment configuration. Never commit real API keys or database credentials._
+
+## 🗺️ Project Roadmap
+
+- [x] Initial full-stack project setup
+- [x] MongoDB Atlas integration
+- [x] Backend server setup
+- [x] Frontend development environment
+- [ ] Complete and test core application features
+- [ ] Production deployment
+- [ ] Further AI-powered career features
+
+## 👨‍💻 Author
+
+**Chirag Verma**
+
+B.Tech – Electronics and Communication Engineering
+
+- GitHub: [@chirag11365](https://github.com/chirag11365)
+
+---
+
+⭐ If you find this project interesting, consider giving it a star!
+
+*Built with curiosity, code, and a vision to make career discovery smarter.*
