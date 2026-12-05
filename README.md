@@ -109,9 +109,25 @@ Use your deployed backend URL when deploying the frontend.
 ```text
 CareerPilotAI/
 │
-├── client/                  # React frontend
+├── client/                      # React + Vite Frontend
+│   ├── src/
+│   │   ├── api/                 
+│   │   ├── components/          
+│   │   ├── pages/               
+│   │   ├── store/               
+│   │   ├── utils/               # Helper functions
+│   │   ├── index.css            
+│   │   ├── main.jsx             # Application entry point
+│   │   └── router.jsx           # Application routing
+│   │
+│   ├── index.html
+│   ├── package.json
+│   ├── package-lock.json
+│   ├── postcss.config.js
+│   ├── tailwind.config.js
+│   └── vite.config.js
 │
-├── server/                  # Node.js backend
+├── server/                      # Node.js + Express Backend
 │   ├── src/
 │   │   ├── agents/
 │   │   ├── config/
@@ -126,9 +142,11 @@ CareerPilotAI/
 │   │
 │   └── package.json
 │
+├── .gitignore
 ├── README.md
 └── spec.md
 ```
+
 
 ## 🎯 Project Goals
 
