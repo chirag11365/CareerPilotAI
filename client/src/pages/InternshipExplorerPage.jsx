@@ -1,0 +1,22 @@
+import { useMemo, useState } from 'react';
+import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
+import { Link } from 'react-router-dom';
+import { ExternalLink, Search, Sparkles } from 'lucide-react';
+import { applicationApi, internshipApi, matchApi } from '../api/queries.js';
+
+export function InternshipExplorerPage() {
+  const cache = useQueryClient(); const [search, setSearch] = useState(''); const [source, setSource] = useState('All'); const [notice, setNotice] = useState('');
+  const list = useQuery({ queryKey: ['internships'], queryFn: internshipApi.list });
+  const matches = useQuery({ queryKey: ['matches'], queryFn: matchApi.list });
+  const sync = useMutation({ mutationFn: internshipApi.sync, onSuccess: async () => { await cache.invalidateQueries({ queryKey: ['internships'] }); setNotice('Opportunities synced for your profile.'); } });
+  const generate = useMutation({ mutationFn: matchApi.generate, onSuccess: async () => { await Promise.all([cache.invalidateQueries({ queryKey: ['matches'] }), cache.invalidateQueries({ queryKey: ['internships'] })]); setNotice('Matches updated.'); } });
+  const save = useMutation({ mutationFn: applicationApi.create, onSuccess: async () => { await Promise.all([cache.invalidateQueries({ queryKey: ['applications'] }), cache.invalidateQueries({ queryKey: ['notifications'] }), cache.invalidateQueries({ queryKey: ['analytics'] })]); setNotice('Added to your application tracker.'); } });
+  const rows = useMemo(() => (list.data?.internships || []).map((item) => ({ ...item, match: matches.data?.matches?.find((m) => String(m.internshipId) === String(item._id)) || item.match })).filter((item) => `${item.title} ${item.company} ${item.description}`.toLowerCase().includes(search.toLowerCase())).filter((item) => source === 'All' || item.source === source).sort((a, b) => (b.match?.score || 0) - (a.match?.score || 0)), [list.data, matches.data, search, source]);
+  const sources = ['All', ...new Set((list.data?.internships || []).map((item) => item.source).filter(Boolean))];
+  return <main className="page-content"><div className="page-title"><div><div className="eyebrow">DISCOVERY</div><h1>Internship explorer</h1><p className="muted">Roles ranked against your current profile.</p></div><div className="action-row"><button className="button secondary" onClick={() => sync.mutate()} disabled={sync.isPending}><Sparkles size={16}/>Sync roles</button><button className="button" onClick={() => generate.mutate()} disabled={generate.isPending}>Generate matches</button></div></div>
+    {notice && <div className="notice">{notice}</div>}{(sync.error || generate.error || list.error) && <div className="error">{(sync.error || generate.error || list.error)?.response?.data?.message || 'Could not load opportunities.'}</div>}
+    <div className="explorer-tools"><div className="searchbox"><Search size={17}/><input value={search} onChange={(e) => setSearch(e.target.value)} placeholder="Search roles or companies"/></div><select value={source} onChange={(e) => setSource(e.target.value)}>{sources.map((item) => <option key={item}>{item}</option>)}</select></div>
+    <div className="opportunity-grid">{rows.map((item) => <article className="card internship-card" key={item._id}><div className="card-topline"><span className="source-pill">{item.source}</span>{item.match && <span className="score-pill">{item.match.score}% match</span>}</div><h2><Link to={`/internships/${item._id}`}>{item.title}</Link></h2><p className="muted">{item.company} · {item.location}</p><p className="description">{item.description?.slice(0, 200)}{item.description?.length > 200 ? '…' : ''}</p><div className="chips">{item.skillsRequired?.slice(0, 5).map((skill) => <span className="chip" key={skill}>{skill}</span>)}</div><div className="card-actions"><Link to={`/internships/${item._id}`}>View details</Link><button className="icon-action" title="Save and open application site" onClick={() => { const popup = window.open('about:blank', '_blank'); save.mutate({ internshipId: item._id, status: 'APPLIED' }, { onSuccess: () => { if (popup) popup.location.href = item.applyLink; else window.location.assign(item.applyLink); }, onError: () => popup?.close() }); }}><ExternalLink size={17}/></button></div></article>)}</div>
+    {!rows.length && <section className="card empty-state">No matching opportunities. Try syncing your profile.</section>}
+  </main>;
+}
