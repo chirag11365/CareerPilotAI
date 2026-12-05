@@ -59,7 +59,7 @@ The platform provides students with a centralized space to manage their career p
 
 <!-- Add more application screenshots here -->
 
-<img width="700" alt="CareerPilot AI Application Screenshot" src="https://github.com/user-attachments/assets/ac99b4df-308e-4e79-a833-f5cbc58388e1"/>
+<img width="500" alt="CareerPilot AI Application Screenshot" src="https://github.com/user-attachments/assets/ac99b4df-308e-4e79-a833-f5cbc58388e1"/>
 
 ## 🚀 Getting Started
 
